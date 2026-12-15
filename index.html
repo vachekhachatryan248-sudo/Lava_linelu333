@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAVA LINELU 333 AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080b18;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px;text-align:center;
+ background:linear-gradient(120deg,#4710a5,#111b49);
+}
+header h1{margin:0;font-size:27px}
+header p{color:#d4c8ff}
+nav{
+ display:flex;flex-wrap:wrap;justify-content:center;
+ gap:9px;padding:15px;
+}
+nav button,.send{
+ background:#171d38;color:white;border:1px solid #754cff;
+ padding:12px 16px;border-radius:12px;
+}
+main{max-width:750px;margin:25px auto;padding:15px}
+.card{
+ background:#11172b;border:1px solid #343d63;
+ padding:20px;border-radius:18px;margin-bottom:18px;
+}
+textarea,input{
+ width:100%;padding:15px;border-radius:12px;
+ background:#080d20;color:white;
+ border:1px solid #555b85;font-size:16px;
+}
+textarea{min-height:110px}
+.send{
+ margin-top:12px;background:#713cff;
+ width:100%;font-size:17px;
+}
+#answer{
+ white-space:pre-wrap;line-height:1.6;
+ color:#d9d5ff;margin-top:15px;
+}
+a{color:#bba4ff}
+footer{text-align:center;color:#888;padding:30px}
+</style>
+</head>
+<body>
+<header>
+<h1>🔥 LAVA LINELU 333</h1>
+<p>Your Personal AI Platform</p>
+</header>
+
+<nav>
+<button onclick="show('Chat')">💬 Chat</button>
+<button onclick="show('Images')">🎨 Images</button>
+<button onclick="show('Video')">🎬 Video</button>
+<button onclick="show('Code')">💻 Code</button>
+<button onclick="show('Voice')">🎤 Voice</button>
+</nav>
+
+<main>
+<div class="card">
+<h2 id="heading">💬 AI Chat</h2>
+<p id="description">Welcome to Lava Linelu 333 AI!</p>
+<textarea id="prompt" placeholder="Գրիր քո հարցը..."></textarea>
+<button class="send" onclick="ask()">✨ Generate</button>
+<div id="answer"></div>
+</div>
+
+<div class="card">
+<h2>🚀 About LAVA</h2>
+<p>Your creative AI workspace.</p>
+<p>Chat • Images • Video • Code • Voice</p>
+</div>
+</main>
+
+<footer>
+© 2026 LAVA LINELU 333
+</footer>
+
+<script>
+let current="Chat";
+
+function show(name){
+ current=name;
+ document.getElementById("heading").innerText=name;
+ document.getElementById("description").innerText=
+ "Welcome to LAVA LINELU 333 "+name+"!";
+ document.getElementById("answer").innerText="";
+}
+
+function ask(){
+ let p=document.getElementById("prompt").value.trim();
+ if(!p){
+  alert("Գրիր հարցդ։");
+  return;
+ }
+ let answer=document.getElementById("answer");
+ answer.innerText="✨ Demo mode: "+current+
+ "\n\nՔո հարցը՝ "+p+
+ "\n\nLAVA LINELU 333-ը պատրաստ է հաջորդ փուլին։";
+}
+</script>
+</body>
+</html>
